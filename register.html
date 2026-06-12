@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="register.css">
+
+<body>
+ 
+
+ 
+  <!-- Page body -->
+  <div class="page-body">
+ 
+    <!-- Modal -->
+    <div class="modal">
+      <div class="modal-header">
+        <h1>Register</h1>
+        <button class="close-btn" aria-label="Close" onclick="this.closest('.modal').style.display='none'">&#x2715;</button>
+      </div>
+ 
+      <!-- Email -->
+      <div class="field error" id="email-field">
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" autocomplete="email" value="" />
+      </div>
+ 
+      <!-- Password -->
+      <div class="field" id="pw-field">
+        <label for="password">Password *</label>
+        <input type="password" id="password" class="has-eye" autocomplete="new-password" />
+        <button class="eye" onclick="togglePw('password', this)" aria-label="Toggle password">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17.94 17.94A10.07 10.07 0 0112 20c-7 0-11-8-11-8a18.45 18.45 0 015.06-5.94"/>
+            <path d="M9.9 4.24A9.12 9.12 0 0112 4c7 0 11 8 11 8a18.5 18.5 0 01-2.16 3.19"/>
+            <line x1="1" y1="1" x2="23" y2="23"/>
+          </svg>
+        </button>
+      </div>
+ 
+      <!-- Repeat Password -->
+      <div class="field" id="pw2-field">
+        <label for="password2">Repeat Password *</label>
+        <input type="password" id="password2" class="has-eye" autocomplete="new-password" />
+        <button class="eye" onclick="togglePw('password2', this)" aria-label="Toggle repeat password">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17.94 17.94A10.07 10.07 0 0112 20c-7 0-11-8-11-8a18.45 18.45 0 015.06-5.94"/>
+            <path d="M9.9 4.24A9.12 9.12 0 0112 4c7 0 11 8 11 8a18.5 18.5 0 01-2.16 3.19"/>
+            <line x1="1" y1="1" x2="23" y2="23"/>
+          </svg>
+        </button>
+      </div>
+ 
+      <!-- TOS -->
+      <div class="tos-row">
+        <input type="checkbox" id="tos" />
+        <label for="tos">I agree to the <a href="#">terms of service</a></label>
+      </div>
+ 
+      <!-- Notice -->
+      <div class="notice">Registration is disabled until we go live.</div>
+ 
+      <!-- Submit -->
+      <button class="register-btn">Register</button>
+    </div>
+ 
+  </div>
+ 
+  <script>
+    function togglePw(id, btn) {
+      const input = document.getElementById(id);
+      const isHidden = input.type === 'password';
+      input.type = isHidden ? 'text' : 'password';
+      // swap icon: eye vs eye-slash
+      btn.innerHTML = isHidden
+        ? `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20">
+            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+            <circle cx="12" cy="12" r="3"/>
+           </svg>`
+        : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20">
+            <path d="M17.94 17.94A10.07 10.07 0 0112 20c-7 0-11-8-11-8a18.45 18.45 0 015.06-5.94"/>
+            <path d="M9.9 4.24A9.12 9.12 0 0112 4c7 0 11 8 11 8a18.5 18.5 0 01-2.16 3.19"/>
+            <line x1="1" y1="1" x2="23" y2="23"/>
+           </svg>`;
+    }
+ 
+    // Focus styling
+    document.querySelectorAll('.field input').forEach(input => {
+      input.addEventListener('focus', () => {
+        input.closest('.field').classList.add('active');
+      });
+      input.addEventListener('blur', () => {
+        input.closest('.field').classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
+

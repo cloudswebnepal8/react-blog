@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+    <title>Login</title>
+</head>
+<body>
+    </head>
+<body>
+ 
+<div class="modal-overlay">
+  <div class="modal">
+    <button class="modal-close" onclick="this.closest('.modal-overlay').style.display='none'">&#x2715;</button>
+ 
+    <h2 class="modal-title">Login</h2>
+ 
+    <!-- Email -->
+    <div class="input-group">
+      <input type="email" id="email" placeholder=" " />
+      <label for="email">Email Address *</label>
+    </div>
+ 
+    <!-- Password -->
+    <div class="input-group">
+      <input type="password" id="password" placeholder=" " />
+      <label for="password">Password *</label>
+      <button class="toggle-eye" onclick="togglePassword()" id="eyeBtn">
+        <!-- Eye-off SVG -->
+        <svg id="eyeIcon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none"
+          viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M13.875 18.825A10.05 10.05 0 0112 19c-5 0-9-4-9-7 
+               0-1.13.476-2.19 1.26-3.07M6.343 6.343A9.956 9.956 0 
+               0112 5c5 0 9 4 9 7 0 1.38-.56 2.67-1.5 3.75M3 3l18 18" />
+        </svg>
+      </button>
+    </div>
+ 
+    <!-- Remember me -->
+    <div class="remember-me">
+      <input type="checkbox" id="remember" />
+      <label for="remember">Remember me</label>
+    </div>
+ 
+    <!-- Hint box -->
+    <div class="hint-box">
+      Email is: <strong>test@web.com</strong><br/>
+      Password is: <strong>HaRzwc</strong>
+    </div>
+ 
+    <!-- Login button -->
+    <button class="btn-login">LOGIN</button>
+ 
+    <!-- Forgot password -->
+    <a href="#" class="forgot-link">Forgot Password?</a>
+  </div>
+</div>
+    
+</body>
+</html>

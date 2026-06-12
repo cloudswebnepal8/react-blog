@@ -6,6 +6,7 @@
   <title>Blog Template</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
 </head>
 <body>
   <!-- Header -->
@@ -16,8 +17,8 @@
       <ul class="nav-links">
         <li><a href="/"> HOME</a></li>
         <li><a href="/blog"> BLOG</a></li>
-        <li><a href="#"> REGISTER</a></li>
-        <li><a href="#">LOGIN</a></li>
+        <li><a href="register.html"> REGISTER</a></li>
+        <li><a href="login.html">LOGIN</a></li>
       </ul>
     </nav>
 
@@ -66,80 +67,183 @@
   </header>
 
   <!-- Features Section -->
-  <section class="features">
-    <h2>Features</h2>
+  <section class="features-section">
+    <h2 class="features-title">Features</h2>
     <div class="feature-grid">
-      <div class="feature"> Feature 1</div>
-      <div class="feature"> Feature 2</div>
-      <div class="feature"> Feature 3</div>
-      <div class="feature"> Feature 4</div>
-      <div class="feature"> Feature 5</div>
-      <div class="feature"> Feature 6</div>
-      <div class="feature">Feature 7</div>
-      <div class="feature"> Feature 8</div>
-      <div class="feature"> Feature 9</div>
+
+      <div class="feature-card">
+        <div class="icon-box icon-green">
+        <i class="fa-solid fa-wrench"></i>
+      </div>
+      <h3 class="feature-name"> Feature 1</h3>
+      <p class="feature-desc">Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon-box icon-purple">
+        <i class="fa-regular fa-calendar"></i>
+      </div>
+      <h3 class="feature-name"> Feature 2</h3>
+      <p class="feature-desc">Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon-box icon-blue">
+        <i class="fa-solid fa-message"></i>
+      </div>
+      <h3 class="feature-name"> Feature 3</h3>
+       <p class="feature-desc">Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="icon-box icon-red">
+        <i class="fa-solid fa-laptop"></i>
+      </div>
+      <h3 class="feature-name"> Feature 4</h3>
+       <p class="feature-desc">Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="icon-box icon-orange">
+        <i class="fa-solid fa-chart-bar"></i>
+      </div>
+      <h3 class="feature-name"> Feature 5</h3>
+       <p class="feature-desc">Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="icon-box icon-lime">
+        <i class="fa-solid fa-headphones"></i>
+      </div>
+      <h3 class="feature-name"> Feature 6</h3>
+       <p class="feature-desc">Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="icon-box icon-indigo">
+        <i class="fa-solid fa-cloud"></i>
+      </div>
+      <h3 class="feature-name">Feature 7</h3>
+       <p class="feature-desc">Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="icon-box icon-pink">
+        <i class="fa-solid fa-code"></i>
+      </div>
+      <h3 class="feature-name"> Feature 8</h3>
+       <p class="feature-desc">Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="icon-box icon-cyan">
+        <i class="fa-solid fa-circle-xmark"></i>
+      </div>
+      <h3 class="feature-name"> Feature 9</h3>
+       <p class="feature-desc">Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et.</p>
+        </div>
+
     </div>
   </section>
   <!-- Pricing Section -->
-  <section class="pricing">
-    <h2> Pricing</h2>
+  <section class="pricing-section">
+    <h2 class="pricing-title"> Pricing</h2>
     <div class="pricing-grid">
-      <div class="plan">
-        <h3> Starter</h3>
-        <p class="price">$14.99 / month</p>
-        <ul>
+      <div class="pricing-card">
+        <div class="plan-name"> Starter</div>
+        <div class="plan-price">
+          <span class="price-amount">$14.99</span>
+          <span class="price-period">/month</span>
+        </div>
+        <ul class="feature-list">
           <li><i class="fas fa-check"></i> Feature 1</li>
           <li><i class="fas fa-check"></i> Feature 2</li>
           <li><i class="fas fa-check"></i> Feature 3</li>
         </ul>
       </div>
-      <div class="plan">
-        <h3>Premium</h3>
-        <p class="price">$29.99 / month</p>
-        <ul>
+     
+        <div class="pricing-card featured">
+        <div class="plan-name"> Premium</div>
+        <div class="plan-price">
+          <span class="price-amount">$29.99</span>
+          <span class="price-period">/month</span>
+        </div>
+        <ul class="feature-list">
           <li><i class="fas fa-check"></i> Feature 1</li>
           <li><i class="fas fa-check"></i> Feature 2</li>
           <li><i class="fas fa-check"></i> Feature 3</li>
         </ul>
       </div>
-      <div class="plan">
-        <h3>Business</h3>
-        <p class="price">$49.99 / month</p>
-        <ul>
+
+     <div class="pricing-card">
+        <div class="plan-name"> Business</div>
+        <div class="plan-price">
+          <span class="price-amount">$49.99</span>
+          <span class="price-period">/month</span>
+          </div>
+        <ul class="feature-list">
           <li><i class="fas fa-check"></i> Feature 1</li>
           <li><i class="fas fa-check"></i> Feature 2</li>
           <li><i class="fas fa-check"></i> Feature 3</li>
         </ul>
       </div>
-      <div class="plan">
-        <h3> Tycoon</h3>
-        <p class="price">$99.99 / month</p>
-        <ul>
+
+       <div class="pricing-card">
+        <div class="plan-name">Tycoon</div>
+        <div class="plan-price">
+          <span class="price-amount">$99.99</span>
+          <span class="price-period">/month</span>
+          </div>
+        <ul class="feature-list">
           <li><i class="fas fa-check"></i> Feature 1</li>
           <li><i class="fas fa-check"></i> Feature 2</li>
           <li><i class="fas fa-check"></i> Feature 3</li>
         </ul>
       </div>
+
     </div>
   </section>
 
   <!-- Footer -->
   <footer class="footer">
-    <div class="getintouch">
-      <textarea name="getintouch" placeholder="Get in touch with us">
-      </textarea>
-      <button class="send">SEND MESSAGE</button>
+    <div class="footer-section">
+
+ <svg class="footer-svg" viewBox="0 0 2880 160"
+         preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,160 C283,160 437,60 720,60 C1003,60 1157,160 1440,160
+               C1723,160 1877,60 2160,60 C2443,60 2597,160 2880,160
+               L2880,0 L0,0 Z" fill="#24282C"/>
+ </svg>
+
 
     </div>
-    <p><i class="fas fa-phone"></i> +1 555 123456 | <i class="fas fa-envelope"></i> support@company.com</p>
-    <p>About the Company: Lorem ipsum dolor sit amet.</p>
+    <div class="footer-content">
+    <div class="getin">
+      <textarea name="getintouch" placeholder="Get in touch with us"></textarea>
+     <button class="send">SEND MESSAGE</button>
+     
+    </div>
+    <div class="contact-support">
+      <div class="contact-item">
+   <button><i class="fas fa-phone"></i></button>
+   <span>+1 555 123456</span>
+   </div>
+   <div class="contact-item">
+   <button><i class="fas fa-envelope"></i></button>
+   <span>support@company.com</span>
+   </div>
+    </div>
+    <div class="company">
+    <h2 class="company-info">About the Company</h2>
+   <span class="about-desc"> Lorem ipsum dolor sit amet, consectateur adispicing elit. Fusce euismod convallis velit, eu auctor lacus vehicula sit amet.</span>
     <div class="social-links">
-      <a href="https://github.com/dunky11/react-saas-template"><i class="fab fa-github"></i></a>
-      <a href="https://facebook.com"><i class="fab fa-facebook"></i></a>
-      <a href="https://linkedin.com"><i class="fab fa-linkedin"></i></a>
-      <a href="https://twitter.com"><i class="fab fa-twitter"></i></a>
+      <button><a href="https://github.com/dunky11/react-saas-template"><i class="fab fa-github"></i></a></button>
+     <button><a href="https://facebook.com"><i class="fab fa-facebook"></i></a></button>
+      <button><a href="https://linkedin.com"><i button class="fab fa-linkedin"></i></a></button>
+      <button><a href="https://twitter.com"><i button class="fab fa-twitter"></i></a></button>
+    </div>
+</div>
     </div>
   </footer>
-  <script src="main.js"></script>
 </body>
 </html>
